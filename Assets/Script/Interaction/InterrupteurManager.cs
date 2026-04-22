@@ -35,7 +35,7 @@ public class InterrupteurManager : MonoBehaviour
     
     private void interrupteurSignalClose()
     {
-        Debug.Log("bleu");
+
         foreach (Interupteur interupteur in interrupteurs)
         {
             if(interupteur.isClose)

@@ -33,14 +33,7 @@ public class Interupteur : MonoBehaviour
             
         }
 
-        if (isClose)
-        {
-            canvasDoor.SetActive(true);
-        }
-        else
-        {
-            canvasDoor.SetActive(false);
-        }
+        canvasDoor.SetActive(isClose);
     }
     
     public void OnTriggerEnter(Collider other)
